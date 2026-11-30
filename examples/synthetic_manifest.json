@@ -1,0 +1,148 @@
+[
+  {
+    "case_id": "synthetic_linear",
+    "inspections": [
+      {
+        "asset_id": "synthetic-beam",
+        "region_id": "face-a",
+        "observed_at": "2026-01-01T12:00:00Z",
+        "damage_report": {
+          "image_id": "synthetic_0.png",
+          "score_representation": "per_image_max_scaled_uint8",
+          "damage": {
+            "mask_width_px": 5,
+            "mask_height_px": 5,
+            "threshold": 0.5,
+            "crack_detected": true,
+            "crack_pixels": 5,
+            "crack_area_percent": 20,
+            "connected_regions_8": 1,
+            "bounding_box": {
+              "x": 0,
+              "y": 0,
+              "width_px": 5,
+              "height_px": 5
+            },
+            "dominant_orientation_deg": 45.0
+          },
+          "physical_scale_mm_per_pixel": null,
+          "loading_conditions": null,
+          "material_properties": null,
+          "inspection_history": null
+        },
+        "imaging_context": {
+          "view_id": "v",
+          "protocol_id": "p",
+          "model_id": "m"
+        },
+        "diagnosis": null
+      },
+      {
+        "asset_id": "synthetic-beam",
+        "region_id": "face-a",
+        "observed_at": "2026-01-06T12:00:00Z",
+        "damage_report": {
+          "image_id": "synthetic_1.png",
+          "score_representation": "per_image_max_scaled_uint8",
+          "damage": {
+            "mask_width_px": 5,
+            "mask_height_px": 5,
+            "threshold": 0.5,
+            "crack_detected": true,
+            "crack_pixels": 6,
+            "crack_area_percent": 24,
+            "connected_regions_8": 1,
+            "bounding_box": {
+              "x": 0,
+              "y": 0,
+              "width_px": 5,
+              "height_px": 5
+            },
+            "dominant_orientation_deg": 45.0
+          },
+          "physical_scale_mm_per_pixel": null,
+          "loading_conditions": null,
+          "material_properties": null,
+          "inspection_history": null
+        },
+        "imaging_context": {
+          "view_id": "v",
+          "protocol_id": "p",
+          "model_id": "m"
+        },
+        "diagnosis": null
+      },
+      {
+        "asset_id": "synthetic-beam",
+        "region_id": "face-a",
+        "observed_at": "2026-01-11T12:00:00Z",
+        "damage_report": {
+          "image_id": "synthetic_2.png",
+          "score_representation": "per_image_max_scaled_uint8",
+          "damage": {
+            "mask_width_px": 5,
+            "mask_height_px": 5,
+            "threshold": 0.5,
+            "crack_detected": true,
+            "crack_pixels": 7,
+            "crack_area_percent": 28,
+            "connected_regions_8": 1,
+            "bounding_box": {
+              "x": 0,
+              "y": 0,
+              "width_px": 5,
+              "height_px": 5
+            },
+            "dominant_orientation_deg": 45.0
+          },
+          "physical_scale_mm_per_pixel": null,
+          "loading_conditions": null,
+          "material_properties": null,
+          "inspection_history": null
+        },
+        "imaging_context": {
+          "view_id": "v",
+          "protocol_id": "p",
+          "model_id": "m"
+        },
+        "diagnosis": null
+      }
+    ],
+    "horizon_days": 5,
+    "holdout": {
+      "asset_id": "synthetic-beam",
+      "region_id": "face-a",
+      "observed_at": "2026-01-16T12:00:00Z",
+      "damage_report": {
+        "image_id": "synthetic_3.png",
+        "score_representation": "per_image_max_scaled_uint8",
+        "damage": {
+          "mask_width_px": 5,
+          "mask_height_px": 5,
+          "threshold": 0.5,
+          "crack_detected": true,
+          "crack_pixels": 8,
+          "crack_area_percent": 32,
+          "connected_regions_8": 1,
+          "bounding_box": {
+            "x": 0,
+            "y": 0,
+            "width_px": 5,
+            "height_px": 5
+          },
+          "dominant_orientation_deg": 45.0
+        },
+        "physical_scale_mm_per_pixel": null,
+        "loading_conditions": null,
+        "material_properties": null,
+        "inspection_history": null
+      },
+      "imaging_context": {
+        "view_id": "v",
+        "protocol_id": "p",
+        "model_id": "m"
+      },
+      "diagnosis": null
+    }
+  }
+]

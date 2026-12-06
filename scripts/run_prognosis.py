@@ -26,7 +26,9 @@ def run(manifest):
         result = analyze(records,horizon)
         results.append(dict(case_id=cid, **result))
         if holdout is not None:
-            labels.append(dict(case_id=cid, actual=all_rows[-1]['coverage'], forecast=result['forecast']))
+            labels.append(dict(case_id=cid, actual=all_rows[-1]['coverage'],
+                               forecast=result['forecast'],
+                               physics_forecast=result['physics_forecast']))
     return dict(results=results, evaluation=evaluate(labels))
 
 

@@ -4,6 +4,7 @@ from math import isfinite, sqrt
 from statistics import mean
 from .structural_evidence import validate_inspection
 from .temporal_comparison import compare_inspections
+from .physics_prognosis import physics_forecast, generate_scenarios
 
 
 def trajectory(records):
@@ -56,5 +57,9 @@ def forecast(rows, horizon_days):
 
 def analyze(records, horizon_days):
     rows = trajectory(records)
-    return dict(trajectory=rows, pseudotime=pseudotime(rows), forecast=forecast(rows,horizon_days),
+    ols = forecast(rows, horizon_days)
+    phys = physics_forecast(rows, horizon_days)
+    scenarios = generate_scenarios(rows, horizon_days, ols)
+    return dict(trajectory=rows, pseudotime=pseudotime(rows), forecast=ols,
+                physics_forecast=phys, scenarios=scenarios,
                 limitation='Mask coverage only; asserted comparability is not registration. No physical deterioration, causal or safety prediction.')
